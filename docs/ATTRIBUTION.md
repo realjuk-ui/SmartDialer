@@ -2,6 +2,10 @@
 
 확인일: 2026-12-18. 기능 참고, 직접 이식한 코드, 연결 API를 구분해 표시합니다.
 
+## Smart Dialer의 배포 라이선스
+
+Smart Dialer는 [GNU GPL v3.0 (GPL-3.0-only)](../LICENSE)으로 배포합니다. 0.11.46의 자체 코드와 수정분도 포함하며 원본·제3자 저작권 및 라이선스 고지는 그대로 유지합니다. 이 선언은 별도 모델 가중치나 제3자 소프트웨어의 이용 조건을 바꾸지 않습니다. 프로젝트 고지는 [SmartDialer-NOTICE.md](../licenses/SmartDialer-NOTICE.md)를 확인하세요.
+
 ## ShizuCallRecorder
 
 - 원본: [kitsumed/ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder)

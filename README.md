@@ -14,6 +14,8 @@
 
 **현재 배포 버전: 0.11.46 · Android 12(API 31) 이상 · 패키지: `kr.smartdialer.app`**
 
+**라이선스: [GNU GPL v3.0 (GPL-3.0-only)](LICENSE)**
+
 [APK 다운로드 · 최신 릴리즈](https://github.com/realjuk-ui/SmartDialer/releases/latest)
 
 ## 주요 기능
@@ -61,4 +63,4 @@
 
 Kotlin·Jetpack Compose 기반이며 `app`, `core`, `data`, `platform`, `localai` 모듈로 구성됩니다. 네이티브 전사·요약에 필요한 whisper.cpp와 llama.cpp 소스 및 관련 고지를 포함합니다. 사용자가 다운로드하는 대형 추론 모델 가중치는 포함하지 않습니다. 벤더 소스에는 토크나이저 검사용 어휘 GGUF가 포함될 수 있습니다.
 
-제3자 소프트웨어의 라이선스와 출처는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 및 [licenses](licenses/)를 확인하세요. Pixel IMS 기반 변경 코드의 GPL-3.0 고지도 포함합니다. 이 문서는 별도의 프로젝트 전체 라이선스를 새로 부여하지 않습니다.
+Smart Dialer는 [GNU GPL v3.0 (GPL-3.0-only)](LICENSE)으로 배포합니다. 이 표기는 0.11.46의 Smart Dialer 자체 코드와 변경분에도 적용합니다. 제3자 코드의 저작권·라이선스 고지는 유지하며, 별도로 다운로드하는 모델의 이용 조건을 변경하지 않습니다. 자세한 출처는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)와 [licenses](licenses/)를 확인하세요.

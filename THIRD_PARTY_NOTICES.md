@@ -1,5 +1,7 @@
 # Third-party dependencies
 
+Smart Dialer-specific code and modifications, including version 0.11.46, are distributed under GNU GPL v3.0 only (`GPL-3.0-only`), as authorized by the project owner on 2026-12-18. See the root `LICENSE` and `licenses/SmartDialer-NOTICE.md`. This declaration preserves the original copyright and license notices of the third-party components below and does not relicense separately downloaded model weights.
+
 ## Prominent project attribution
 
 - **ShizuCallRecorder** by kitsumed: https://github.com/kitsumed/ShizuCallRecorder — reference project for the non-root, Shizuku/shell-based call-recording approach. No direct source import has been established from the current Smart Dialer tree and retained notices. The reviewed upstream revision `5753bdb7183f885d1d8ee2e4998e45325ea627a0` declares GPL-3.0 with additional Section 7 terms in its LICENSE; do not confuse the reference relationship with a confirmed code fork or with the MIT-licensed Shizuku API.
