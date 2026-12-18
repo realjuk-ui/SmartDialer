@@ -1,5 +1,12 @@
 # Third-party dependencies
 
+## Prominent project attribution
+
+- **ShizuCallRecorder** by kitsumed: https://github.com/kitsumed/ShizuCallRecorder — reference project for the non-root, Shizuku/shell-based call-recording approach. No direct source import has been established from the current Smart Dialer tree and retained notices. The reviewed upstream revision `5753bdb7183f885d1d8ee2e4998e45325ea627a0` declares GPL-3.0 with additional Section 7 terms in its LICENSE; do not confuse the reference relationship with a confirmed code fork or with the MIT-licensed Shizuku API.
+- **Pixel IMS** by kyujin-cho: https://github.com/kyujin-cho/pixel-volte-patch/tree/1.3.2 — actual adaptation of the instrumentation and CarrierConfig permission/broker flow, commit `0b4b5fef31e4e4904eece60bdb360ea3111ac3aa`. The full GPL-3.0 text and modification notice are retained in `licenses/PixelIMS-GPL-3.0.txt` and `licenses/PixelIMS-NOTICE.md`.
+
+See the public documentation's `docs/ATTRIBUTION.md` for the reviewed scope and upstream links. Reference acknowledgments do not replace the license obligations of imported code.
+
 The application uses the following libraries through their published artifacts. Their license notices remain applicable to redistributed binaries and source.
 
 | Library | Source / license |

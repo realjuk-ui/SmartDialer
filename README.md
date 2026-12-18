@@ -2,6 +2,16 @@
 
 음성·영상통화, 연락처, 통화 녹음과 전사·요약을 한곳에서 사용하는 Android 전화 앱입니다.
 
+**녹음 기능은 [ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder)의 Shizuku 기반 비루팅 통화 녹음 방식을 참고했으며, IMS 설정은 [Pixel IMS 1.3.2](https://github.com/kyujin-cho/pixel-volte-patch/tree/1.3.2)의 권한 위임·broker 코드를 일부 이식했습니다.**
+
+| 참고·기반 프로젝트 | 사용 범위와 출처 |
+| --- | --- |
+| [ShizuCallRecorder · kitsumed](https://github.com/kitsumed/ShizuCallRecorder) | 비루팅 통화 녹음 방식의 참고 프로젝트. 현재 직접 코드 이식 기록은 확인되지 않아 코드 포크로 표기하지 않습니다. 원본은 GPL-3.0 및 Section 7 추가 조건을 명시합니다. |
+| [Pixel IMS · kyujin-cho](https://github.com/kyujin-cho/pixel-volte-patch/tree/1.3.2) | 1.3.2의 instrumentation·권한 위임·CarrierConfig broker 일부 이식. GPL-3.0 전문과 변경 고지를 포함합니다. |
+| [Shizuku API · RikkaApps](https://github.com/RikkaApps/Shizuku-API) | 외부 Shizuku의 shell 권한을 사용하는 연결 API. MIT 라이선스. |
+
+[출처·사용 범위와 라이선스 확인](docs/ATTRIBUTION.md)
+
 **현재 배포 버전: 0.11.46 · Android 12(API 31) 이상 · 패키지: `kr.smartdialer.app`**
 
 [APK 다운로드 · 최신 릴리즈](https://github.com/realjuk-ui/SmartDialer/releases/latest)
