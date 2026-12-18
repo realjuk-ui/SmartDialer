@@ -1,0 +1,6 @@
+<resources>
+    <string name="debug_widget_label">디버깅 ON/OFF</string>
+    <string name="debug_widget_toggle">디버깅 ON/OFF 토글</string>
+    <string name="debug_widget_refresh">새로고침</string>
+    <string name="debug_widget_description">2×1 디버깅 토글 · Shizuku 시작/종료 · 현재 상태 새로고침</string>
+</resources>

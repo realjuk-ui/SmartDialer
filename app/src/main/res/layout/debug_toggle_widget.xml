@@ -1,0 +1,31 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_card"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:paddingStart="12dp" android:paddingEnd="8dp"
+    android:background="@drawable/debug_widget_background">
+    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView android:id="@+id/widget_status" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="DEBUG" android:textColor="#FFF4F4F5" android:textStyle="bold" android:textSize="11sp"
+            android:fontFamily="sans-serif" android:includeFontPadding="false" android:maxLines="1"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10sp" android:autoSizeMaxTextSize="11sp" android:autoSizeStepGranularity="1sp" />
+        <TextView android:id="@+id/widget_state" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="조회 불가" android:textColor="#FFF4F4F5" android:textStyle="bold" android:textSize="13sp"
+            android:includeFontPadding="false" android:maxLines="1"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="9sp" android:autoSizeMaxTextSize="13sp" android:autoSizeStepGranularity="1sp" />
+        <TextView android:id="@+id/widget_note" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="새로고침" android:textColor="#FFAEAFB2" android:textSize="10sp"
+            android:includeFontPadding="false" android:maxLines="1"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="8sp" android:autoSizeMaxTextSize="10sp" android:autoSizeStepGranularity="1sp" />
+        <TextView android:id="@+id/widget_updated" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="2dp" android:text="--:--" android:textColor="#FFAEAFB2" android:textSize="10sp"
+            android:includeFontPadding="false" android:maxLines="1" />
+    </LinearLayout>
+    <ImageView android:id="@+id/widget_toggle" android:layout_width="44dp" android:layout_height="48dp"
+        android:paddingStart="4dp" android:paddingEnd="4dp" android:paddingTop="13dp" android:paddingBottom="13dp"
+        android:src="@drawable/debug_switch_unknown" android:scaleType="fitCenter"
+        android:contentDescription="@string/debug_widget_toggle" android:background="?android:attr/selectableItemBackgroundBorderless" />
+    <ImageView android:id="@+id/widget_refresh" android:layout_width="36dp" android:layout_height="48dp"
+        android:padding="9dp" android:src="@drawable/debug_widget_refresh" android:scaleType="fitCenter"
+        android:contentDescription="@string/debug_widget_refresh" android:background="?android:attr/selectableItemBackgroundBorderless" />
+</LinearLayout>
